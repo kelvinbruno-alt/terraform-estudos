@@ -1,0 +1,10 @@
+
+# Providers baixados pelo terraform init (recriados em cada máquina)
+.terraform/
+
+# State: guarda o estado real dos recursos, não vai para o Git
+*.tfstate
+*.tfstate.*
+
+# Log gerado quando o Terraform trava
+crash.log
