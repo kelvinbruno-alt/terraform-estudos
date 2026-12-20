@@ -8,3 +8,6 @@
 
 # Log gerado quando o Terraform trava
 crash.log
+
+# Ex. 1: arquivo gerado pelo apply
+ex1/boas_vindas.txt
