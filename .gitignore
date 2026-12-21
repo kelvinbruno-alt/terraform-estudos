@@ -11,3 +11,6 @@ crash.log
 
 # Ex. 1: arquivo gerado pelo apply
 ex1/boas_vindas.txt
+
+# Ex. 2: arquivos gerados pelo apply
+ex2/ambiente_*.txt
